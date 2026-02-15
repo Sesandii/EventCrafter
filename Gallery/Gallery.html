@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Craft - Gallery</title>
+    <link rel="stylesheet" href="Gallery.css"> 
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">EventCrafter</a>
+
+        <nav class="navbar">
+            <a href="../home-signed/home-signed.php">Home</a>
+                <a href="../Gallery/Gallery.html">Gallery</a>
+                <a href="../Services/Services.html">Services</a>
+                <a href="../About/aboutus.html">About</a>
+                <a href="../contactus/contactus.html">Contact</a>
+                <a href="../Reviews/Reviews.html">Review</a>
+                <a href="../Help/help.html">Help</a>
+        </nav>
+
+        
+    </header>
+
+    <section id="gallery" class="gallery-container">
+        <h2 class="event-craft-gallery">Event Crafter Gallery</h2>
+
+        <div class="event-category">
+            <img src="birthday_party.jpeg" alt="Birthday Party">
+            <div class="caption">Birthday Party</div>
+        </div>
+        <div class="event-category">
+            <img src="wedding_event.jpeg" alt="Wedding Event">
+            <div class="caption">Wedding Event</div>
+        </div>
+        <div class="event-category">
+            <img src="anniversary_party.jpeg" alt="Anniversary Party">
+            <div class="caption">Anniversary Party</div>
+        </div>
+        <div class="event-category">
+            <img src="farewell_party.jpeg" alt="Farewell Party">
+            <div class="caption">Farewell Party</div>
+        </div>
+        <div class="event-category">
+            <img src="alms_giving.jpg" alt="Alms Giving">
+            <div class="caption">Alms Giving</div>
+        </div>
+    </section>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-content" id="lightboxImg">
+        <div class="caption"></div>
+    </div>
+    <footer>
+        <ul class="social_icon">
+            <li><a href="#"><ion-icon name="logo-facebook"></ion-icon></a></li>
+            <li><a href="#"><ion-icon name="logo-twitter"></ion-icon></a></li>
+            <li><a href="#"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+            <li><a href="#"><ion-icon name="logo-instagram"></ion-icon></a></li>
+        </ul>
+        <ul class="menu">
+            <li><a href="../home-signed/home-signed.php">Home</a></li>
+            <li><a href="../About/aboutus.html">About</a></li>
+            <li><a href="../Services/Services.html">Services</a></li>
+            <li><a href="../Gallery/Gallery.html">Gallery</a></li>
+            <li><a href="../Reviews/Reviews.html">Reviews</a></li>
+            <li><a href="../contactus/contactus.html">Contact</a></li>
+            <li><a href="../Help/help.html">Help</a></li>
+        </ul>
+        <p>©2024 EventCrafter | All Rights Reserved</p>
+    </footer>
+
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script>
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const images = document.querySelectorAll('.event-category img');
+        const captionText = document.querySelector('.caption');
+
+        images.forEach((img) => {
+            img.addEventListener('click', function() {
+                lightbox.style.display = 'block';
+                lightboxImg.src = this.src;
+                captionText.innerHTML = this.alt;
+            });
+        });
+
+        const closeLightbox = document.querySelector('.close');
+        closeLightbox.addEventListener('click', function() {
+            lightbox.style.display = 'none';
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<html>
+<head>
+    <title>EventCrafter</title>
+    <link rel="stylesheet" href="home.css">
+
+    <script>
+        function signin() {
+           window.location.href='./login/log.html';
+        }
+
+        function signup() {
+           window.location.href='./register/register.html';
+        }
+    </script>
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo">EventCrafter</a>
+
+        <nav class="navbar">
+            <a href="#">Home</a>
+            <a href="Gallery/Gallery.html">Gallery</a>
+            <a href="Services/Services.html">Services</a>
+            <a href="About/aboutus.html">About</a>
+            <a href="contactus/contactus.html">Contact</a>
+            <a href="Reviews/Reviews.html">Review</a>
+            <a href="Help/help.html">Help</a>
+        </nav>
+
+        <nav class="navbutton">
+            <button class="btn white-btn" id="signin" onclick="signin()">Sign In</button>
+            <button class="btn" id="register" onclick="signup()">Sign Up</button>
+        </nav>
+    </header>
+    <div class="overlay">
+        <h1>Welcome to EventCrafter</h1>
+        <p>Your Premier Destination for Unforgettable Events</p>
+        <a href="./booking/booking.html" class="book-now-btn">Book Now</a>
+    </div>
+</body>
+</html>

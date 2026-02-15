@@ -1,0 +1,93 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE-edge">
+        <meta name="viewport" content="width-device-width,initial-scale=1.0">
+        <title>Contact Us</title>
+        <link rel="stylesheet" href="contactus.css">
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    </head>
+
+    <body>
+        <header class="header">
+            <a href="#" class="logo">EventCrafter</a>
+
+            <nav class="navbar">
+                <a href="../home-signed/home-signed.php">Home</a>
+                <a href="../Gallery/Gallery.html">Gallery</a>
+                <a href="../Services/Services.html">Services</a>
+                <a href="../About/aboutus.html">About</a>
+                <a href="../contactus/contactus.html">Contact</a>
+                <a href="../Reviews/Reviews.html">Review</a>
+                <a href="../Help/help.html">Help</a>
+            </nav>
+
+            
+        </header>
+
+        <div class="container">
+            <div class="item">
+                <div class="contact">
+                    <div class="first-text">
+                        Let's get in touch
+                    </div>
+                    <div class="second-text">
+                        Drop us a line,or give us a headsup if you are interesed in visiting us
+                    </div>
+                    <img src="7fca2f5d-1a49-46a9-bf07-bc2fdf3c487a.png" class="image">
+                    <div class="third-text">
+                        Address : 150 Stace Road, Colombo<br>
+                        Phone Number : 0112343372 / 0719536874<br>
+                        Email : eventcrafter@gmail.com
+                    </div>
+                </div>
+                <div class="submit-form">
+                    <h4 class="fourth-text text">Contact Us</h4>
+                    
+                    <form action="contact.php" method="POST">
+                        <div class="input-box">
+                            <input type="text" class="input" name="name" required>
+                            <label for="">Name</label>
+                        </div>
+                        <div class="input-box">
+                            <input type="email" class="input" name="email" required>
+                            <label for="">Email</label>
+                        </div>
+                        <div class="input-box">
+                            <input type="tel" class="input" name="mobile" required>
+                            <label for="">Phone</label>
+                        </div>
+                        <div class="input-box">
+                            <textarea name="message" class="input" required id="message" cols="30" rows="10"></textarea>
+                            <label for="">Message</label>
+                        </div>
+                        <input type="submit" value="Submit" class="btn">
+                    </form>
+                    
+                </div>
+            </div>
+        </div>
+        <footer>
+            <ul class="social_icon">
+                <li><a href="#"><ion-icon name="logo-facebook"></ion-icon></a></li>
+                <li><a href="#"><ion-icon name="logo-twitter"></ion-icon></a></li>
+                <li><a href="#"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+                <li><a href="#"><ion-icon name="logo-instagram"></ion-icon></a></li>
+            </ul>
+            <ul class="menu">
+                <li><a href="../home.html">Home</a></li>
+                <li><a href="../About/aboutus.html">About</a></li>
+                <li><a href="../Services/Services.html">Services</a></li>
+                <li><a href="../Gallery/Gallery.html">Gallery</a></li>
+                <li><a href="../Reviews/Reviews.html">Reviews</a></li>
+                <li><a href="../contactus/contactus.html">Contact</a></li>
+                <li><a href="../Help/help.html">Help</a></li>
+            </ul>
+            <p>©2024 EventCrafter | All Rights Reserved</p>
+        </footer>
+    
+    
+        <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+        <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    </body>
+</html>
